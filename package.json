@@ -1,0 +1,23 @@
+{
+  "name": "practice-writing-unittests-dani-l",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hiideehoo/practice-writing-unitTests-dani-l.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/hiideehoo/practice-writing-unitTests-dani-l/issues"
+  },
+  "homepage": "https://github.com/hiideehoo/practice-writing-unitTests-dani-l#readme",
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
